@@ -1,4 +1,4 @@
-##The following libraries were used in the build of this site. 
+## The following libraries were used in the build of this site. 
 <br/><br/>
 ### Libraries
 Framework - [Next.js](https://nextjs.org/docs/getting-started)<br/>
