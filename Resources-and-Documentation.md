@@ -7,4 +7,5 @@ Team & Process Page Carousel - [React Pure Carousel](https://express-labs.github
 
 ### Additional Helpful Resources<br/>
 React's useEffect Hook - [React Docs](https://reactjs.org/docs/hooks-effect.html)<br/>
-React's useState Hook - [React Docs](https://reactjs.org/docs/hooks-state.html)
+React's useState Hook - [React Docs](https://reactjs.org/docs/hooks-state.html) <br/>
+Flexbox Cheatsheet - [CSS Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
