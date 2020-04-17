@@ -1,5 +1,5 @@
 ## Component List 
-* Head (Next)
+* [Head (Next)](https://nextjs.org/docs/api-reference/next/head)
 * Hamburger Nav / Mobile Hamburger Nav (Global)
 * Page Hero (Global) 
 * Page Transistion (Global)
