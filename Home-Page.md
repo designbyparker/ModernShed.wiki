@@ -1,5 +1,3 @@
-#Home Page
-
 ## Component List
 * Head
 * Nav
