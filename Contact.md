@@ -6,4 +6,6 @@
 * Contact Form 
 * Footer / Mobile Footer
 
-
+## Libraries 
+* superagent
+* useEffect/useState
