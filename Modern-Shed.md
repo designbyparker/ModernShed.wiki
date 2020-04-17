@@ -1,4 +1,4 @@
-## Welcome to the ModernShed wiki!
+## ModernShed Documentation
 ---
 
 Site - [Modern Shed](https://mo-she.now.sh) <br/>
