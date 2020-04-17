@@ -6,7 +6,7 @@ Framework - [Next.js](https://nextjs.org/) v9.3.2
 
 ---
 
-Get Started<br/>
+[Getting Started ](https://github.com/designbyparker/ModernShed/wiki/Getting-Started)<br/>
 Resources/Docs<br/>
 Site Library<br/>
 Component Library
