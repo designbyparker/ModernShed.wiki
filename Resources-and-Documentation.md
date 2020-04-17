@@ -1,6 +1,4 @@
-## The following libraries were used in the build of this site. 
-<br/>
-### Libraries
+## The following libraries were used in the build of this site. <br/>
 Framework - [Next.js](https://nextjs.org/docs/getting-started)<br/>
 AJAX (HTTP) - [Superagent](https://visionmedia.github.io/superagent/)<br/>
 Team & Process Page Carousel - [React Pure Carousel](https://express-labs.github.io/pure-react-carousel/)<br/>
