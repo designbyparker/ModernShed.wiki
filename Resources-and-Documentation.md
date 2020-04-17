@@ -1,5 +1,5 @@
 ## The following libraries were used in the build of this site. 
-<br/><br/>
+<br/>
 ### Libraries
 Framework - [Next.js](https://nextjs.org/docs/getting-started)<br/>
 AJAX (HTTP) - [Superagent](https://visionmedia.github.io/superagent/)<br/>
