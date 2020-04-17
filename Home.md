@@ -6,9 +6,9 @@ Framework - [Next.js](https://nextjs.org/) v9.3.2
 
 ---
 
-Get Started
-Resources/Docs
-Site Library
+Get Started<br/>
+Resources/Docs<br/>
+Site Library<br/>
 Component Library
 
 
