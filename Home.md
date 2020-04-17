@@ -1,1 +1,14 @@
-Welcome to the ModernShed wiki!
+## ModernShed Documentation
+---
+
+Site - [Modern Shed](https://mo-she.now.sh) <br/>
+Framework - [Next.js](https://nextjs.org/) v9.3.2
+
+---
+
+[Getting Started ](https://github.com/designbyparker/ModernShed/wiki/Getting-Started)<br/>
+Resources/Docs<br/>
+Site Library<br/>
+Component Library
+
+
