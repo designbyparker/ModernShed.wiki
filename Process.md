@@ -8,3 +8,5 @@
 * Contact CTA / Mobile Contact CTA (Global)
 * Newsletter (Global)
 * Footer / Mobile Footer  (Global)
+
+The Process page uses the getInitialProps method to asynchronously fetch data from `https://modern-shed.com/services/shedfeatured` and passes the data as a prop to the FeaturedShedsCarousel component. 
