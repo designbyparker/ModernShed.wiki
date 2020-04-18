@@ -8,4 +8,3 @@ React's useEffect Hook - [React Docs](https://reactjs.org/docs/hooks-effect.html
 React's useState Hook - [React Docs](https://reactjs.org/docs/hooks-state.html) <br/>
 Flexbox Cheatsheet - [CSS Tricks](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)<br/>
 CSS Grid Guide - [CSS Tricks](https://css-tricks.com/snippets/css/complete-guide-grid/)<br/>
-This is a really comprehensive talk by Wes Bos on CSS Grid - [CSS Grid](https://www.youtube.com/watch?v=DCZdCKjnBCs)
