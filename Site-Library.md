@@ -1,7 +1,7 @@
 # Site Library
 
 ## The Modern Shed website consists of the following pages
-* Home 
+* [Home](https://github.com/designbyparker/ModernShed/wiki/Home-Page)
 * Our Story
 * Process
 * Sheds
