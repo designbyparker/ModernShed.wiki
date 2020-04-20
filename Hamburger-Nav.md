@@ -3,7 +3,7 @@
 There are 2 hamburger nav menus, one is for mobile/tablet and one is for desktop. 
 
 ### Desktop <br/>
-Takes one prop: navClass → This prop sets a class on the containing element of the menu in order to set a custom background color for each page.<br/> *CSS is in the hamburger-nav.scss file
+Recieves one prop: navClass → This prop sets a class on the containing element of the menu in order to set a custom background color for each page.<br/> *CSS is in the hamburger-nav.scss file
 
 ### Mobile <br/>
 No Props
