@@ -25,6 +25,6 @@ None
 <br/>
 Sets the button text to Thanks!
 
-### NotAAMatch
+### notAMatch
 <br/>
 Sets an error message to the state of "error", which is displayed on the dom above the button. 
