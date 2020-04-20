@@ -8,8 +8,8 @@
 * Featured Home
 * Tailored / Tailored Mobile
 * The Difference / The Difference Mobile
-*[ Contact CTA / Mobile Contact CTA](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
+* [Contact CTA / Mobile Contact CTA](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
 * [Newsletter](https://github.com/designbyparker/ModernShed/wiki/Newsletter)
-*[ Footer / Mobile Footer ](https://github.com/designbyparker/ModernShed/wiki/Footer)
+* [Footer / Mobile Footer ](https://github.com/designbyparker/ModernShed/wiki/Footer)
 
 This page uses getInitialProps to asynchronously call `https://modern-shed.com/services/homefeatured` for featured sheds on the featured home component as well as, `https://modern-shed.com/services/home` for the landing carousel. These are called on page load. 
