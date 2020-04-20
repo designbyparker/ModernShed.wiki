@@ -3,7 +3,7 @@
 * [Nav](https://github.com/designbyparker/ModernShed/wiki/Nav)
 * [Hamburger Nav / Mobile Hamburger Nav](https://github.com/designbyparker/ModernShed/wiki/Hamburger-Nav)
 * [Page Transition (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Transistion)
-* Desktop Carousel / Mobile Carousel
+* [Desktop Carousel / Mobile Carousel](https://github.com/designbyparker/ModernShed/wiki/Landing-Carousel)
 * What We Do / What We Do Mobile
 * Featured Home
 * Tailored / Tailored Mobile
