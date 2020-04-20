@@ -7,7 +7,7 @@
 * [What We Do](https://github.com/designbyparker/ModernShed/wiki/What-We-Do)
 * [Featured Home](https://github.com/designbyparker/ModernShed/wiki/Featured-Home)
 * [Tailored / Tailored Mobile](https://github.com/designbyparker/ModernShed/wiki/Tailored)
-* The Difference / The Difference Mobile
+* [The Difference / The Difference Mobile](https://github.com/designbyparker/ModernShed/wiki/The-Difference)
 * [Contact CTA / Mobile Contact CTA](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
 * [Newsletter](https://github.com/designbyparker/ModernShed/wiki/Newsletter)
 * [Footer / Mobile Footer ](https://github.com/designbyparker/ModernShed/wiki/Footer)
