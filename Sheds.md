@@ -6,8 +6,8 @@
 * [Uses](https://github.com/designbyparker/ModernShed/wiki/Uses) 
 * [Sizes](https://github.com/designbyparker/ModernShed/wiki/Size)
 * [Contact CTA / Mobile Contact CTA](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
-* Materials / Mobile Materials
-* Windows / Tablet Windows / Mobile Windows
-* Doors / Tablet Doors / Mobile Doors
+* [Materials](https://github.com/designbyparker/ModernShed/wiki/Materials)
+* [Doors](https://github.com/designbyparker/ModernShed/wiki/Doors)
+* [Windows](https://github.com/designbyparker/ModernShed/wiki/Windows)
 * [Newsletter (Global)](https://github.com/designbyparker/ModernShed/wiki/Newsletter)
 * [Footer / Mobile Footer (Global)](https://github.com/designbyparker/ModernShed/wiki/Footer)
