@@ -3,8 +3,8 @@
 * [Page Transition (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Transistion)
 * [Hamburger Nav / Mobile Hamburger Nav (Global)](https://github.com/designbyparker/ModernShed/wiki/Hamburger-Nav)
 * [Page Hero (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Hero)
-* Uses / Mobile Uses 
-* Sizes
+* [Uses](https://github.com/designbyparker/ModernShed/wiki/Uses) 
+* [Sizes](https://github.com/designbyparker/ModernShed/wiki/Size)
 * [Contact CTA / Mobile Contact CTA](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
 * Materials / Mobile Materials
 * Windows / Tablet Windows / Mobile Windows
