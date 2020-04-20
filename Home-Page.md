@@ -5,7 +5,7 @@
 * [Page Transition (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Transistion)
 * [Desktop Carousel / Mobile Carousel](https://github.com/designbyparker/ModernShed/wiki/Landing-Carousel)
 * [What We Do](https://github.com/designbyparker/ModernShed/wiki/What-We-Do)
-* Featured Home
+* [Featured Home](https://github.com/designbyparker/ModernShed/wiki/Featured-Home)
 * Tailored / Tailored Mobile
 * The Difference / The Difference Mobile
 * [Contact CTA / Mobile Contact CTA](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
