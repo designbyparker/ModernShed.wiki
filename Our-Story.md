@@ -5,7 +5,7 @@
 * [Page Hero (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Hero)
 * [Founders](https://github.com/designbyparker/ModernShed/wiki/Founders)
 * [Our Team Carousel](https://github.com/designbyparker/ModernShed/wiki/Our-Team-Carousel)
-* Our Team Mobile
+* [Our Team](https://github.com/designbyparker/ModernShed/wiki/Our-Team-Mobile)
 * [Contact CTA / Mobile Contact CTA (Global)](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
 * [Footer / Mobile Footer (Global)](https://github.com/designbyparker/ModernShed/wiki/Footer)
 
