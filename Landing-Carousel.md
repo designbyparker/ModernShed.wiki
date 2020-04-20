@@ -2,8 +2,10 @@
 <br/>
 This feature requires two components, one for mobile & tablet and another for desktop. 
 <br/>
+
 ### Desktop
 <br/>
+
 #### Props
 <br/>
 - sheds → featured shed data from the `https://modern-shed.com/services/home` service
