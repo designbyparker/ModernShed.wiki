@@ -1,6 +1,6 @@
 ## Component List
 * [Head (Next)](https://nextjs.org/docs/api-reference/next/head)
-* Nav
+* [Nav](https://github.com/designbyparker/ModernShed/wiki/Nav)
 * [Hamburger Nav / Mobile Hamburger Nav](https://github.com/designbyparker/ModernShed/wiki/Hamburger-Nav)
 * [Page Transition (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Transistion)
 * Desktop Carousel / Mobile Carousel
