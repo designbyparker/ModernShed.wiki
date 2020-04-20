@@ -1,6 +1,5 @@
 ## Contact CTA 
 <br/>
-<br/>
 
 There are two global components one for desktop and tablet, the other for mobile. 
 
