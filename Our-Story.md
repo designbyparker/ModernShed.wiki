@@ -3,8 +3,9 @@
 * [Page Transition (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Transistion)
 * [Hamburger Nav / Mobile Hamburger Nav (Global)](https://github.com/designbyparker/ModernShed/wiki/Hamburger-Nav)
 * [Page Hero (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Hero)
-* Founders
-* Our Team
+* [Founders](https://github.com/designbyparker/ModernShed/wiki/Founders)
+* [Our Team Carousel](https://github.com/designbyparker/ModernShed/wiki/Our-Team-Carousel)
+* Our Team Mobile
 * [Contact CTA / Mobile Contact CTA (Global)](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
 * [Footer / Mobile Footer (Global)](https://github.com/designbyparker/ModernShed/wiki/Footer)
 
