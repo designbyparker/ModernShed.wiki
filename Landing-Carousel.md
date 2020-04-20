@@ -17,7 +17,8 @@ The use effect hook is used to find the offset width of the screen. The setBound
 <br/>
 setBounds
 </br>
-params: <br/>
+params:
+<br/>
 - offset
 <br/>
 This method takes the offset value of the screen width and sets state of the leftBound and rightBound hooks. 
@@ -25,6 +26,8 @@ This method takes the offset value of the screen width and sets state of the lef
 <br/>
 <br/>
 handleMouseMove
+<br/>
+params:
 <br/>
 - event
 <br/>
