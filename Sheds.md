@@ -1,13 +1,13 @@
 ## Component List
-* Head (Next)
-* Page Transition (Global)
-* Hamburger Nav / Mobile Hamburger Nav (Global)
-* Page Hero (Global)
+* [Head (Next)](https://nextjs.org/docs/api-reference/next/head)
+* [Page Transition (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Transistion)
+* [Hamburger Nav / Mobile Hamburger Nav (Global)](https://github.com/designbyparker/ModernShed/wiki/Hamburger-Nav)
+* [Page Hero (Global)](https://github.com/designbyparker/ModernShed/wiki/Page-Hero)
 * Uses / Mobile Uses 
 * Sizes
-* Contact CTA / Mobile Contact CTA
+* [Contact CTA / Mobile Contact CTA](https://github.com/designbyparker/ModernShed/wiki/Contact-CTA)
 * Materials / Mobile Materials
 * Windows / Tablet Windows / Mobile Windows
 * Doors / Tablet Doors / Mobile Doors
-* Newsletter
-* Footer / Mobile Footer (Global)
+* [Newsletter (Global)](https://github.com/designbyparker/ModernShed/wiki/Newsletter)
+* [Footer / Mobile Footer (Global)](https://github.com/designbyparker/ModernShed/wiki/Footer)
