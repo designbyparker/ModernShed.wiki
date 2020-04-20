@@ -7,6 +7,7 @@ This is a global component used for all three view sizes.
 ### handleSummit 
 <br/>
 Params: 
+</br>
 * event
 
 The input values are assigned to an object named payload, those values are then validated with regex. If they are both valid then the method callNewsletter is called with payload passed as an argument. If either or both are invalid then the method notAMatch is called. 
@@ -14,6 +15,7 @@ The input values are assigned to an object named payload, those values are then 
 ### callNewsletter
 <br>
 Params: 
+</br>
 * payload
 <br/>
 This method uses superagent to POST the payload object to `https://www.modern-shed.com/api/newsletter`  If the response returns with a 200 status code updateState is called, otherwise notAMatch is called. 
@@ -21,6 +23,7 @@ This method uses superagent to POST the payload object to `https://www.modern-sh
 ### updateState
 <br/>
 Params:
+</br>
 None
 <br/>
 Sets the button text to Thanks!
