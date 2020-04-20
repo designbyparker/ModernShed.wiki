@@ -1,6 +1,6 @@
 # Newsletter 
-
-This is a global component used for all three view sizes. It uses superagent to make to POST user email and zipcode to `https://www.modern-shed.com/api/newsletter`
+<br/>
+This is a global component used for all three view sizes. 
 ---
 
 ## Methods
