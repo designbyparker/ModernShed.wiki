@@ -2,7 +2,7 @@
 
 ### Props
 <br/>
-- show → Uses state to toggle the class of the parent element between show and hide. 
+- show → Uses state to toggle the class of the parent element between show and hide. <br/>
 - page → Sets the h1 to the name of the page. 
 
 <br/><br/>
